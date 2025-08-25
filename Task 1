@@ -1,1 +1,38 @@
-# Main-flow-assignments
+#1. The sum of Two Numbers
+Objective: Write a program to calculate the sum of two numbers.
+Input: Two integers.
+Output: Single integer, their sum.
+Hint: Use the simple addition (+) operator.
+
+Solution-
+a = int(input("Enter the first number: "))
+b = int(input("Enter the second number: "))
+sum = a + b
+print("The sum is:", sum)
+
+Output-
+Enter the first number: 3
+Enter the second number: 5
+The sum is: 8
+
+#2. Odd or Even
+Objective: Determine whether a number is odd or even.
+Input: A single integer.
+Output: "Odd" or "Even".
+Hint: Check the remainder when divided by 2 (number % 2 == 0 for even).
+
+Solution-
+number = int(input("Enter a number: "))
+if number % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+output-
+Enter a number: 11
+Odd
+Enter a number: 32
+Even
+
+
+
